@@ -13,6 +13,7 @@ import { extractUrl, urlHashToObj, isNumber, getOffsetTop, toPx } from '../utils
 import { useSafeAreaFrame, useTailwind } from '.';
 import TopBar from './TopBar';
 import Footer from './Footer';
+import { CLOSURE_DATE, EXPORT_TOOL_URL, POST_URL } from './ClosureNotice';
 
 import logoFull from '../images/logo-full.svg';
 
@@ -106,6 +107,12 @@ const Landing = () => {
           </div>
           <div className={tailwind('relative pt-6 pb-16 sm:pb-24')}>
             <TopBar />
+            <aside aria-label="Justnote is closing" className={tailwind('mx-auto mt-6 max-w-7xl px-4 sm:px-6')}>
+              <div className={tailwind('rounded-lg border border-gray-200 bg-white px-4 py-3 md:flex md:items-center md:justify-between')}>
+                <p className={tailwind('text-base text-gray-600 md:pr-6')}><span className={tailwind('font-medium text-gray-900')}>Justnote closes on {CLOSURE_DATE}.</span> Sign-ups and subscriptions have stopped. If you already use Justnote, it keeps working until then, and every extra feature is free. <a className={tailwind('rounded-xs font-medium text-gray-900 underline focus:outline-none focus:ring-2 focus:ring-gray-400')} href={POST_URL} target="_blank" rel="noreferrer">Read why we’re closing</a>.</p>
+                <a className={tailwind('mt-2 inline-block shrink-0 rounded-xs font-medium text-gray-900 underline focus:outline-none focus:ring-2 focus:ring-gray-400 md:mt-0')} href={EXPORT_TOOL_URL} target="_blank" rel="noreferrer">Move your notes out →</a>
+              </div>
+            </aside>
             <div className={tailwind('mx-auto mt-16 max-w-7xl px-4 sm:mt-24 sm:px-6')}>
               <div className={tailwind('text-center')}>
                 <h1 className={tailwind('text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl md:text-5xl')}>

@@ -1,5 +1,18 @@
 # Justnote
 
+> [!IMPORTANT]
+> **Justnote closes on 31 December 2027.** Justnote no longer sells
+> subscriptions, and justnote.cc no longer creates new accounts. If you already
+> use Justnote, it keeps working until then, and every extra feature is free.
+> Then sign-in and sync stop, and in January 2028 we delete everything you’ve
+> stored on our servers. [Read why we’re closing](https://medium.com/@stxapps/brace-to-and-justnote-close-at-the-end-of-2027-7a09d05a6b93).
+>
+> To move your notes to another app, export them in Settings → Data → Export All
+> Data, then drop the file on the
+> [Justnote export converter](https://stxapps.com/tools/justnote-export). It
+> turns the export into Markdown and HTML files, one per note with its images,
+> and it runs in your browser, so your notes aren’t uploaded.
+
 Justnote is a privacy-focused note-taking app that you can use easily, take notes rapidly, and, importantly, truly own your account and data.
 
 ## 🎨 Features

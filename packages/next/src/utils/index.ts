@@ -13,7 +13,7 @@ import {
   DELETING, MERGING, DIED_ADDING, DIED_UPDATING, DIED_MOVING, DIED_DELETING,
   DIED_MERGING, VALID_URL, NO_URL, ASK_CONFIRM_URL, VALID_LIST_NAME, NO_LIST_NAME,
   TOO_LONG_LIST_NAME, DUPLICATE_LIST_NAME, COM_JUSTNOTECC_SUPPORTER, ACTIVE, NO_RENEW,
-  GRACE, ON_HOLD, PAUSED, UNKNOWN, NOTE_DATE_FORMAT_SYSTEM, NOTE_DATE_FORMAT_YSMSD,
+  GRACE, ON_HOLD, PAUSED, NOTE_DATE_FORMAT_SYSTEM, NOTE_DATE_FORMAT_YSMSD,
   NOTE_DATE_FORMAT_MSDSY, NOTE_DATE_FORMAT_DSMSY, NOTE_DATE_FORMAT_YHMHD,
   NOTE_DATE_FORMAT_MHDHY, NOTE_DATE_FORMAT_DHMHY, NOTE_DATE_FORMAT_YOMOD,
   NOTE_DATE_FORMAT_MODOY, NOTE_DATE_FORMAT_DOMOY, NOTE_DATE_FORMAT_YMMMD,
@@ -1174,15 +1174,9 @@ export const getNormalizedPurchases = (purchases) => {
 };
 
 export const doEnableExtraFeatures = (purchases) => {
-  // If just purchased, enable extra features.
-  // Can have pro features or premium features that not included here,
-  //   just don't use this function to enable the features.
-  const purchase = getLatestPurchase(purchases);
-
-  if (!purchase) return false;
-  if ([ACTIVE, NO_RENEW, GRACE].includes(purchase.status)) return true;
-  if (purchase.status === UNKNOWN) return null;
-  return false;
+  // Justnote closes on 31 December 2027, and subscriptions are no longer sold,
+  //   so every extra feature is free for everyone, with or without a purchase.
+  return true;
 };
 
 export const createNoteFPath = (listName, fname, subName) => {

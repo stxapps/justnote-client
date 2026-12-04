@@ -18,6 +18,7 @@ import NoteListItems from './NoteListItems';
 import NoteListLock from './NoteListLock';
 import LoadingNoteListItems from './LoadingNoteListItems';
 import Text from './CustomText';
+import { ClosureBar } from './ClosureNotice';
 
 const NoteList = (props) => {
 
@@ -153,6 +154,7 @@ const NoteList = (props) => {
     <View style={[tailwind('h-full w-full min-w-64'), { elevation: 0 }]}>
       {/* TopBar */}
       <NoteListTopBar onSidebarOpenBtnClick={onSidebarOpenBtnClick} />
+      <ClosureBar />
       {/* Main */}
       <View style={tailwind('min-h-0 flex-shrink flex-grow')}>
         {noteListItems}
